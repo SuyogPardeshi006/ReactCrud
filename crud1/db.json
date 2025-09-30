@@ -1,0 +1,28 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Suyog Pardeshi",
+      "age": 26,
+      "gender": "Male"
+    },
+    {
+      "id": "2",
+      "name": "Apeksha Kolhe",
+      "age": 28,
+      "gender": "Female"
+    },
+    {
+      "id": "3",
+      "name": "Gaurav Nanaware",
+      "age": 29,
+      "gender": "Male"
+    },
+    {
+      "id": "5",
+      "name": "Divyesh Kachve",
+      "age": 26,
+      "gender": "Male"
+    }
+  ]
+}
